@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: burlywood;
+}
+.texarea h1 {
+    margin-bottom: 10px;
+    color: goldenrod;
+}
+ .add {
+    width: 4rem;
+    height: 2rem;
+    background-color: rgb(44, 251, 44);
+    color: white;
+}
+.tex {
+    height: 1.5rem;
+    padding: 10px;
+    border-radius: 20px;
+    height: 2em;
+    font-size: larger;
+}
+
+
+
+.showTex h1{
+    display: inline;
+    color: aliceblue;
+    
+    
+}
+.delet{
+    width: 3rem;
+    height: 2rem;
+    background-color: red;
+    color: white;
+    
+}
+.container{
+    background-color: rgb(128, 72, 0);
+    /* height: 20rem; */
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px 5px black;
+}
+
+.alertCon{
+    position: absolute;
+    top: 40px;
+}
+.alert{
+    /* position: absolute; */
+    /* top: 40px; */
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    font-weight: bolder;
+    font-size: larger;
+    
+}
+.line{
+    position: absolute;
+    width: 100%;
+    background-color: green;
+    height: 5px;
+    bottom: 0;
+    right: 0px;
+    
+}
+.inline{
+    position: absolute;
+    width: 100%;
+    background-color: white;
+    height: 5px;
+    bottom: 0;
+    right: 0px;
+    animation-name: line;
+    animation-duration: 5s;
+    animation-direction: reverse;
+    animation-timing-function: ease-in-out;
+}
+@keyframes line {
+    /* 0% {width: 100%;} */
+    100% {width: 0;}
+}
